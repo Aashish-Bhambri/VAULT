@@ -2,9 +2,11 @@
 import React, { useState } from 'react';
 
 const ImageSlider = ({ screenshots = [], defaultImage, alt }) => {
+  const screenshotList = screenshots ?? [];
+
   // Use first 5-6 screenshots from RAWG
-  const images = screenshots.length > 0 
-    ? screenshots.slice(0, 5) 
+  const images = screenshotList.length > 0 
+    ? screenshotList.slice(0, 5) 
     : [{ id: -1, image: defaultImage }];
 
   const [currentIndex, setCurrentIndex] = useState(0);
