@@ -9,6 +9,6 @@ const backendBaseUrl = (import.meta.env.VITE_BACKEND_URL || defaultBackendUrl).r
 
 const backendApi = axios.create({
   baseURL: backendBaseUrl,
-});
+}); 
 
 export default backendApi;

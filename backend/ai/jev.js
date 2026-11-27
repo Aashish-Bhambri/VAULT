@@ -22,7 +22,7 @@ const decisionSchema = z.object({
     needsMemory: z.boolean(),
     reasoning: z.string().describe("Why this route was selected")
 });
-
+console.log(decisionSchema)
 export async function decide(message, context = {}) {
     const { output } = await generateText({
         model: groq(AI_CONFIG.decisionModel || "llama-3.3-70b-versatile"),
